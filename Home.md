@@ -8,3 +8,8 @@
 ## Correctors
 * [Transformer实现文本纠错](https://github.com/naivenlp/naivenlp/wiki/transformer)
 
+## Similarity
+* [字符串相似度计算](https://github.com/naivenlp/naivenlp/wiki/similarity)
+
+## Data Structures
+* [Trie树的使用](https://github.com/naivenlp/naivenlp/wiki/trie)
